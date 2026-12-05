@@ -9,5 +9,3 @@ if (container) {
 
     root.render(<App/>);
 }
-
-
